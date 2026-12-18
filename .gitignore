@@ -6,6 +6,8 @@ __pycache__/
 # C extensions
 *.so
 
+nexora_env/
+
 # Distribution / packaging
 .Python
 build/
@@ -221,3 +223,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Project data - do not commit datasets
+Datasets/
+dataset/
+*.csv
+*.xls
+*.xlsx

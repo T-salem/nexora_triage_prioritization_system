@@ -1,0 +1,10 @@
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+xgboost
+plotly
+mlflow
+dagshub
+snap
